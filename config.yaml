@@ -1,0 +1,48 @@
+project_name: "Customer Churn Prediction"
+random_seed: 42
+data:
+  training_path: "dataset/customer_churn_dataset-training-master.csv"
+  testing_path: "dataset/customer_churn_dataset-testing-master.csv"
+artifacts:
+  directory: "artifacts"
+  preprocessor_path: "artifacts/preprocessor.joblib"
+  model_path: "artifacts/model.joblib"
+  metrics_path: "artifacts/metrics.json"
+  roc_curve_path: "artifacts/roc_curve.png"
+  confusion_matrix_path: "artifacts/confusion_matrix.png"
+  shap_summary_path: "artifacts/shap_summary.png"
+  log_path: "artifacts/train.log"
+features:
+  target: "Churn"
+  drop_columns:
+    - "CustomerID"
+  categorical:
+    - "Gender"
+    - "Subscription Type"
+    - "Contract Length"
+  numerical:
+    - "Age"
+    - "Tenure"
+    - "Usage Frequency"
+    - "Support Calls"
+    - "Payment Delay"
+    - "Total Spend"
+    - "Last Interaction"
+model:
+  device: "gpu"
+  gpu_platform_id: 0
+  gpu_device_id: 0
+  n_estimators: 300
+  max_depth: 7
+  learning_rate: 0.05
+  num_leaves: 31
+  min_child_samples: 20
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_alpha: 0.1
+  reg_lambda: 0.1
+evaluation:
+  threshold: 0.5
+api:
+  host: "0.0.0.0"
+  port: 8000

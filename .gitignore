@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+artifacts/*.joblib
+artifacts/*.json
+artifacts/*.log
+!artifacts/roc_curve.png
+!artifacts/confusion_matrix.png
+!artifacts/shap_summary.png
+dist/
+build/
+*.egg-info/
+.env
+
+# Data
+dataset/
