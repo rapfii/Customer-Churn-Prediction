@@ -14,9 +14,18 @@
 
 ## 🖼️ Visualizations
 
-| ROC Curve | Confusion Matrix | SHAP Summary |
-|:---:|:---:|:---:|
-| ![roc](artifacts/roc_curve.png) | ![matrix](artifacts/confusion_matrix.png) | ![shap](artifacts/shap_summary.png) |
+### 📈 ROC Curve
+![ROC Curve](artifacts/roc_curve.png)
+
+---
+
+### 📋 Confusion Matrix
+![Confusion Matrix](artifacts/confusion_matrix.png)
+
+---
+
+### 🔮 SHAP Summary Plot
+![SHAP Summary](artifacts/shap_summary.png)
 
 ---
 
